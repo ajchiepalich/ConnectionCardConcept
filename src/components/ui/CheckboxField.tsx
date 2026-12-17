@@ -40,7 +40,7 @@ export function CheckboxField({
         >
           <span className="size-2 rounded-[2px] bg-transparent" />
         </span>
-        <span className="text-[14px] font-medium leading-[1.35] text-cc-ink">
+        <span className="text-[17px] font-medium leading-[1.35] text-cc-ink">
           {label}
         </span>
       </label>

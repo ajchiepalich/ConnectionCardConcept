@@ -40,7 +40,7 @@ export function TextAreaField({
         rows={connection ? 3 : rows}
         className={
           connection
-            ? "h-[76px] w-full resize-none rounded-[10px] border border-cc-line bg-white px-3 py-2.5 text-[13px] leading-[1.4] text-cc-ink placeholder:text-cc-placeholder focus:border-cc-blue focus:outline-none focus:ring-2 focus:ring-cc-mist"
+            ? "h-[104px] w-full resize-none rounded-[10px] border border-cc-line bg-white px-3 py-2.5 text-base leading-[1.4] text-cc-ink placeholder:text-cc-placeholder focus:border-cc-blue focus:outline-none focus:ring-2 focus:ring-cc-mist"
             : "w-full resize-y rounded-xl border border-slate-200 bg-white px-4 py-3 text-base text-slate-900 shadow-sm transition-colors placeholder:text-slate-400 focus:border-highlands-500 focus:outline-none focus:ring-2 focus:ring-highlands-200 focus:ring-offset-1"
         }
       />
