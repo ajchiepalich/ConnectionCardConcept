@@ -12,6 +12,14 @@
   --highlands-600: #2a6fa8;
   --highlands-700: #1e5a8a;
   --highlands-800: #1a4a72;
+  --cc-ink: #101314;
+  --cc-navy: #06354b;
+  --cc-blue: #0b517a;
+  --cc-blue-soft: #6aadd4;
+  --cc-mist: #e6f2f8;
+  --cc-muted: #55707d;
+  --cc-placeholder: #718894;
+  --cc-line: #e4e4e4;
 }
 
 @theme inline {
@@ -26,6 +34,14 @@
   --color-highlands-600: var(--highlands-600);
   --color-highlands-700: var(--highlands-700);
   --color-highlands-800: var(--highlands-800);
+  --color-cc-ink: var(--cc-ink);
+  --color-cc-navy: var(--cc-navy);
+  --color-cc-blue: var(--cc-blue);
+  --color-cc-blue-soft: var(--cc-blue-soft);
+  --color-cc-mist: var(--cc-mist);
+  --color-cc-muted: var(--cc-muted);
+  --color-cc-placeholder: var(--cc-placeholder);
+  --color-cc-line: var(--cc-line);
   --font-sans: var(--font-source-sans);
 }
 

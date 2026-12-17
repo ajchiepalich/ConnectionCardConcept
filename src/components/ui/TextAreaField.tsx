@@ -6,6 +6,8 @@ interface TextAreaFieldProps {
   placeholder?: string;
   helperText?: string;
   rows?: number;
+  /** `connection` matches the stepped card: placeholder-only, fixed height. */
+  appearance?: "default" | "connection";
 }
 
 export function TextAreaField({
@@ -16,10 +18,18 @@ export function TextAreaField({
   placeholder,
   helperText,
   rows = 5,
+  appearance = "default",
 }: TextAreaFieldProps) {
+  const connection = appearance === "connection";
+
   return (
-    <div className="flex flex-col gap-1.5">
-      <label htmlFor={id} className="text-sm font-medium text-slate-700">
+    <div className={connection ? "flex flex-col" : "flex flex-col gap-1.5"}>
+      <label
+        htmlFor={id}
+        className={
+          connection ? "sr-only" : "text-sm font-medium text-slate-700"
+        }
+      >
         {label}
       </label>
       <textarea
@@ -27,10 +37,14 @@ export function TextAreaField({
         value={value}
         onChange={(e) => onChange(e.target.value)}
         placeholder={placeholder}
-        rows={rows}
-        className="w-full resize-y rounded-xl border border-slate-200 bg-white px-4 py-3 text-base text-slate-900 shadow-sm transition-colors placeholder:text-slate-400 focus:border-highlands-500 focus:outline-none focus:ring-2 focus:ring-highlands-200 focus:ring-offset-1"
+        rows={connection ? 3 : rows}
+        className={
+          connection
+            ? "h-[76px] w-full resize-none rounded-[10px] border border-cc-line bg-white px-3 py-2.5 text-[13px] leading-[1.4] text-cc-ink placeholder:text-cc-placeholder focus:border-cc-blue focus:outline-none focus:ring-2 focus:ring-cc-mist"
+            : "w-full resize-y rounded-xl border border-slate-200 bg-white px-4 py-3 text-base text-slate-900 shadow-sm transition-colors placeholder:text-slate-400 focus:border-highlands-500 focus:outline-none focus:ring-2 focus:ring-highlands-200 focus:ring-offset-1"
+        }
       />
-      {helperText && (
+      {helperText && !connection && (
         <p className="text-sm text-slate-500">{helperText}</p>
       )}
     </div>

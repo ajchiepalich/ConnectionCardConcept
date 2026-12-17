@@ -37,14 +37,17 @@ const initialPrayerRequest: PrayerRequestState = {
 interface UseConnectionCardFormOptions {
   /** Skip contact-field validation when user is already known */
   isKnownUser?: boolean;
+  /** First-render values. Later changes do not reset the form. */
+  initialMyInformation?: MyInformationState;
 }
 
 export function useConnectionCardForm(
   options: UseConnectionCardFormOptions = {}
 ) {
   const { isKnownUser = false } = options;
-  const [myInformation, setMyInformation] =
-    useState<MyInformationState>(initialMyInformation);
+  const [myInformation, setMyInformation] = useState<MyInformationState>(
+    options.initialMyInformation ?? initialMyInformation
+  );
   const [decisions, setDecisions] = useState<DecisionsState>(initialDecisions);
   const [prayerRequest, setPrayerRequest] =
     useState<PrayerRequestState>(initialPrayerRequest);

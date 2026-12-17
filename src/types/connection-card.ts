@@ -35,6 +35,8 @@ export interface MyInformationState {
   campus: CampusId | "";
   isFirstTimeGuest: boolean;
   notes: string;
+  /** Collected on the stepped connection card. Omitted by the original form. */
+  birthdate?: string;
 }
 
 /** Recognized user profile from session / CRM — used for personalized experience */
