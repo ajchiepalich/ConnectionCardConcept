@@ -14,7 +14,6 @@ import { TextAreaField } from "../../ui/TextAreaField";
 import { TextField } from "../../ui/TextField";
 import { SuccessState } from "../SuccessState";
 import { FloatingFormNav } from "./FloatingFormNav";
-import { GLASS_BACKDROP } from "./GlassSurface";
 
 const cardClass =
   "rounded-[20px] bg-white shadow-[0_0_23.5px_0_#00000026]";
@@ -187,18 +186,8 @@ export function ConnectionCardV2Page({
     <form
       onSubmit={handleSubmit}
       noValidate
-      className="relative min-h-dvh flex-1 bg-transparent text-cc-ink"
+      className="relative min-h-dvh flex-1 bg-white text-cc-ink"
     >
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img
-        src={GLASS_BACKDROP}
-        alt=""
-        className="pointer-events-none fixed inset-0 z-0 h-dvh w-full object-cover"
-      />
-      <div
-        aria-hidden="true"
-        className="pointer-events-none fixed inset-x-0 top-0 bottom-[8.75rem] z-[1] bg-white"
-      />
       <main className="relative z-10 mx-auto flex w-full max-w-[390px] flex-col gap-[30px] px-6 pt-[34px] pb-40">
         {welcome ? (
           <div className="flex items-start justify-between gap-4">
@@ -348,7 +337,7 @@ export function ConnectionCardV2Page({
       />
 
       <div className="pointer-events-none fixed inset-x-0 bottom-0 z-20">
-        <p className="mx-auto w-full max-w-[390px] px-6 pb-[18px] text-center text-[9px] leading-[1.35] text-white drop-shadow-[0_1px_2px_rgba(0,0,0,0.75)]">
+        <p className="mx-auto w-full max-w-[390px] px-6 pb-[18px] text-center text-[9px] leading-[1.35] text-cc-muted">
           {LEGAL_NOTE}
         </p>
       </div>
