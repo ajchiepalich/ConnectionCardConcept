@@ -10,7 +10,7 @@ const pillShadow = "shadow-[0_6px_14px_0_#0b527329]";
 const pillFocus =
   "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cc-blue-soft focus-visible:ring-offset-2";
 const pillShape =
-  "pointer-events-auto relative inline-flex h-[46px] items-center gap-2 overflow-hidden rounded-full px-[22px] text-[14px] font-bold";
+  "pointer-events-auto relative inline-flex h-[52px] items-center gap-2 overflow-hidden rounded-full px-[22px] text-[17px] font-bold";
 
 /**
  * Pinned to the bottom of the window. These actions are not in document

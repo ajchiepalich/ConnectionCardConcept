@@ -54,7 +54,7 @@ export function TextField({
         aria-describedby={hasError ? `${id}-error` : undefined}
         className={
           connection
-            ? `h-10 w-full rounded-[10px] border bg-white px-3 text-[13px] leading-[1.4] text-cc-ink placeholder:text-cc-placeholder focus:outline-none focus:ring-2 ${
+            ? `h-12 w-full rounded-[10px] border bg-white px-3 text-base leading-[1.4] text-cc-ink placeholder:text-cc-placeholder focus:outline-none focus:ring-2 ${
                 hasError
                   ? "border-red-400 focus:border-red-400 focus:ring-red-100"
                   : "border-cc-line focus:border-cc-blue focus:ring-cc-mist"
@@ -69,7 +69,7 @@ export function TextField({
       {hasError && (
         <p
           id={`${id}-error`}
-          className={connection ? "text-[12px] text-red-600" : "text-sm text-red-600"}
+          className="text-sm text-red-600"
           role="alert"
         >
           {error}

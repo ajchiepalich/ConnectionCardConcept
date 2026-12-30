@@ -66,8 +66,8 @@ function personalErrors(
 
 function StepProgress({ step }: { step: 1 | 2 }) {
   return (
-    <div className="flex w-[82px] shrink-0 flex-col items-end gap-2">
-      <p className="text-[10px] font-bold tracking-[0.8px] whitespace-nowrap text-cc-blue uppercase">
+    <div className="flex w-[96px] shrink-0 flex-col items-end gap-2">
+      <p className="text-xs font-bold tracking-[0.8px] whitespace-nowrap text-cc-blue uppercase">
         Step {step} of 2
       </p>
       <div className="flex h-[5px] w-full gap-1" aria-hidden="true">
@@ -97,15 +97,15 @@ function SectionHeading({
 }) {
   return (
     <div className="flex items-center justify-between gap-3">
-      <h2 className="text-[12px] font-bold tracking-normal text-cc-blue uppercase">
+      <h2 className="text-[15px] font-bold tracking-normal text-cc-blue uppercase">
         {title}
       </h2>
       {helperTone === "pill" ? (
-        <span className="rounded-full bg-cc-mist px-2 py-1 text-[10px] font-semibold text-cc-muted">
+        <span className="rounded-full bg-cc-mist px-2.5 py-1 text-[13px] font-semibold text-cc-muted">
           {helper}
         </span>
       ) : (
-        <p className="text-[10px] font-normal text-cc-muted">{helper}</p>
+        <p className="text-[13px] font-normal text-cc-muted">{helper}</p>
       )}
     </div>
   );
@@ -174,7 +174,7 @@ export function ConnectionCardV2Page({
     return (
       <div className="min-h-dvh flex-1 bg-white">
         <main className="mx-auto flex min-h-dvh w-full max-w-[390px] items-center px-6 py-10">
-          <SuccessState onReset={handleReset} />
+          <SuccessState onReset={handleReset} size="large" />
         </main>
       </div>
     );
@@ -192,7 +192,7 @@ export function ConnectionCardV2Page({
         {welcome ? (
           <div className="flex items-start justify-between gap-4">
             <div className="flex min-w-0 flex-col gap-1.5">
-              <h1 className="text-[21px] font-bold leading-[1.1]">
+              <h1 className="text-[28px] font-bold leading-[1.1]">
                 Welcome back,
                 <br />
                 {myInformation.firstName || MOCK_KNOWN_USER.firstName}!
@@ -200,7 +200,7 @@ export function ConnectionCardV2Page({
               <Link
                 href="/v2"
                 replace
-                className="w-fit text-[14px] leading-normal text-cc-blue underline decoration-solid"
+                className="w-fit text-base leading-normal text-cc-blue underline decoration-solid"
               >
                 Not you? Start over
               </Link>
@@ -213,7 +213,7 @@ export function ConnectionCardV2Page({
           <div className="flex items-end justify-between gap-4">
             <h1
               className={`font-bold leading-[1.1] ${
-                step === 1 ? "text-[20px]" : "text-[21px]"
+                step === 1 ? "text-[26px]" : "text-[28px]"
               }`}
             >
               Let’s Connect
@@ -322,7 +322,7 @@ export function ConnectionCardV2Page({
               />
             </section>
             {submitError && (
-              <p className="text-[13px] text-red-600" role="alert">
+              <p className="text-base text-red-600" role="alert">
                 {submitError}
               </p>
             )}
@@ -337,7 +337,7 @@ export function ConnectionCardV2Page({
       />
 
       <div className="pointer-events-none fixed inset-x-0 bottom-0 z-20">
-        <p className="mx-auto w-full max-w-[390px] px-6 pb-[18px] text-center text-[9px] leading-[1.35] text-cc-muted">
+        <p className="mx-auto w-full max-w-[390px] px-6 pb-[18px] text-center text-xs leading-[1.35] text-cc-muted">
           {LEGAL_NOTE}
         </p>
       </div>
